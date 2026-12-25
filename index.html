@@ -57,6 +57,7 @@ nav a:hover{color:var(--text)}
 .contact>img{width:100%;border-radius:28px}
 footer{padding:1.5rem 0 2.5rem;color:var(--soft);font-size:1rem;text-align:center}
 
+@media (max-width:380px){.brand{display:none}header .wrap{justify-content:center}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 .hero .years{margin-top:1.6rem;color:var(--sky);font-size:clamp(1.65rem,3.2vw,2.35rem);font-weight:700;letter-spacing:-.02em;line-height:1.15}
 .hero .role{margin-top:.7rem}
@@ -85,6 +86,7 @@ h3{font-size:1.5rem;font-weight:700;line-height:1.25;letter-spacing:-.015em}
 @media (max-width:480px){
   body{font-size:1.0625rem}
   .brand span{display:none}
+  nav{gap:.75rem;font-size:.92rem}
   .skills{grid-template-columns:1fr;gap:1.75rem}
 }
 </style>
@@ -92,7 +94,7 @@ h3{font-size:1.5rem;font-weight:700;line-height:1.25;letter-spacing:-.015em}
 <body>
 <header><div class="wrap">
   <a class="brand" href="#top">Cedie <span>Ian Lamela</span></a>
-  <nav aria-label="Main"><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#contact">Contact</a></nav>
+  <nav aria-label="Main"><a href="#experience">Experience</a><a href="#education">Education</a><a href="#skills">Skills</a><a href="#contact">Contact</a></nav>
 </div></header>
 
 <main id="top" class="wrap">
@@ -134,6 +136,20 @@ h3{font-size:1.5rem;font-weight:700;line-height:1.25;letter-spacing:-.015em}
       <li>
         <p class="when"><b>May 2019 to Nov 2019</b>Metro Cebu</p>
         <div><h3>Digital Specialist</h3><p class="org">Datawords Group</p><ul><li>Developed front-end web pages with HTML, CSS and JavaScript</li><li>Troubleshot and localized client websites</li><li>Managed web hosting and CMS sites in WordPress, Joomla, Sitecore and Drupal</li></ul></div>
+      </li>
+    </ol>
+  </section>
+
+  <section id="education">
+    <h2>Education 🏫</h2>
+    <ol class="jobs">
+      <li>
+        <p class="when"><b>Jun 2015 to Mar 2019</b></p>
+        <div><h3>Cebu Institute of Technology</h3><p class="org">Bachelor of Science in Information Technology</p></div>
+      </li>
+      <li>
+        <p class="when"><b>Jun 2006 to Mar 2015</b></p>
+        <div><h3>University of San Carlos</h3><p class="org">Elementary to high school</p></div>
       </li>
     </ol>
   </section>
