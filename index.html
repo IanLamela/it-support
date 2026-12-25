@@ -71,6 +71,8 @@ h3{font-size:1.5rem;font-weight:700;line-height:1.25;letter-spacing:-.015em}
 .jobs ul{margin-top:1rem;padding-left:1.15rem;color:var(--soft)}
 .jobs ul li+li{margin-top:.35rem}
 .jobs ul li::marker{color:var(--sky)}
+.school{display:flex;align-items:center;gap:1.5rem}
+.school img{flex:none;width:96px;height:96px;border-radius:18px}
 .skills{margin:3rem 0 0;display:grid;grid-template-columns:repeat(3,1fr);gap:2.5rem clamp(1.5rem,4vw,3.5rem)}
 .skills dt{font-size:1.25rem;font-weight:650;line-height:1.3}
 .skills dd{margin:.5rem 0 0;color:var(--soft)}
@@ -87,6 +89,8 @@ h3{font-size:1.5rem;font-weight:700;line-height:1.25;letter-spacing:-.015em}
   body{font-size:1.0625rem}
   .brand span{display:none}
   nav{gap:.75rem;font-size:.92rem}
+  .school{gap:1rem}
+  .school img{width:76px;height:76px;border-radius:14px}
   .skills{grid-template-columns:1fr;gap:1.75rem}
 }
 </style>
@@ -145,11 +149,11 @@ h3{font-size:1.5rem;font-weight:700;line-height:1.25;letter-spacing:-.015em}
     <ol class="jobs">
       <li>
         <p class="when"><b>Jun 2015 to Mar 2019</b></p>
-        <div><h3>Cebu Institute of Technology</h3><p class="org">Bachelor of Science in Information Technology</p></div>
+        <div class="school"><img src="assets/school-cit.webp" width="96" height="96" loading="lazy" alt=""><div><h3>Cebu Institute of Technology</h3><p class="org">Bachelor of Science in Information Technology</p></div></div>
       </li>
       <li>
         <p class="when"><b>Jun 2006 to Mar 2015</b></p>
-        <div><h3>University of San Carlos</h3><p class="org">Elementary to high school</p></div>
+        <div class="school"><img src="assets/school-usc.webp" width="96" height="96" loading="lazy" alt=""><div><h3>University of San Carlos</h3><p class="org">Elementary to high school</p></div></div>
       </li>
     </ol>
   </section>
